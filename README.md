@@ -10,6 +10,7 @@
 - HTML
 - CSS
 - JavaScript
+- AI
 - Git & GitHub
 
 ## 🎯 Career Goal
