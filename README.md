@@ -1,31 +1,27 @@
 # Hi, I'm Shaik Sameera 👋
 
-🎓 B.Tech Computer Science Student (2024–2028)
+🎓 B.Tech Computer Science and Engineering Student
 
-💻 Passionate about Artificial Intelligence and Web Development
+💻 Passionate about Web Development and Artificial Intelligence.
+
+I enjoy building modern web applications, exploring AI technologies, and continuously improving my programming skills through hands-on projects. My goal is to create innovative, user-centric, and AI-powered digital solutions that solve real-world problems.
 
 ## 🚀 Currently Learning
-- Python
 - Java
-- HTML
-- CSS
-- JavaScript
-- AI
+- Python
+- HTML, CSS & JavaScript
+- React
 - Git & GitHub
 
-## 🎯 Career Goal
-To become an AI Engineer and Full-Stack Web Developer by building real-world projects and continuously improving my skills.
+## 🛠️ Technologies
+Java • Python • HTML • CSS • JavaScript • React • Git • GitHub
 
-## 🛠️ Skills
-- Python
-- Java
-- HTML
-- CSS
-- JavaScript
-- Git
-- GitHub
+## 🎯 Goals
+- Build impactful Web Development and AI projects
+- Contribute to open-source projects
+- Continuously learn and grow as a developer
 
-## 📫 Connect with Me
+📫 **Let's Connect**
 - LinkedIn: www.linkedin.com/in/shaik-sameera-053b77331
 
-⭐ "Learning, Building, and Growing Every Day."
+⭐ *Learning. Building. Growing.*
